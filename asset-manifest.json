@@ -1,0 +1,14 @@
+{
+  "files": {
+    "main.css": "/Tasty-Treat/static/css/main.1e8cc8ea.css",
+    "main.js": "/Tasty-Treat/static/js/main.b91653a5.js",
+    "static/media/about-small-image.jpeg": "/Tasty-Treat/static/media/about-small-image.c3f6776c753bdf0455fa.jpeg",
+    "index.html": "/Tasty-Treat/index.html",
+    "main.1e8cc8ea.css.map": "/Tasty-Treat/static/css/main.1e8cc8ea.css.map",
+    "main.b91653a5.js.map": "/Tasty-Treat/static/js/main.b91653a5.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.1e8cc8ea.css",
+    "static/js/main.b91653a5.js"
+  ]
+}
